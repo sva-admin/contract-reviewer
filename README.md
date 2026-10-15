@@ -54,3 +54,4 @@ MIT. See [LICENSE](LICENSE). The grant covers the SV Academy text in this reposi
 
 - All of our published skills: [github.com/sva-admin/claude-skills](https://github.com/sva-admin/claude-skills)
 - Courses and free lessons: [sv-academy.org](https://sv-academy.org)
+- Software and AI built for your business: [svinnovation.com](https://svinnovation.com), Silicon Valley Innovation, the company behind SV Academy
